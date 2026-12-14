@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Lytera UA LAT
  * Description:       Transliterates Ukrainian characters in post, page and term slugs and in attachment file names to Latin (official KMU 2010 standard).
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Vlad Zelinskyi
@@ -17,7 +17,7 @@
 defined( 'ABSPATH' ) || exit;
 
 define( 'UATR_FILE', __FILE__ );
-define( 'UATR_VERSION', '1.0.0' );
+define( 'UATR_VERSION', '1.0.1' );
 define( 'UATR_BATCH', 100 );
 
 require __DIR__ . '/includes/class-uatr-translit.php';

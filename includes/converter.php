@@ -120,7 +120,7 @@ function uatr_find( $type, $after ) {
 			$new     = wp_unique_term_slug( sanitize_title( $decoded ), $term );
 			$items[] = array(
 				'id'    => (int) $term->term_id,
-				'title' => $term->name,
+				'title' => html_entity_decode( $term->name, ENT_QUOTES, 'UTF-8' ),
 				'kind'  => $tax ? $tax->labels->singular_name : $term->taxonomy,
 				'old'   => $decoded,
 				'new'   => $new,
@@ -137,7 +137,7 @@ function uatr_find( $type, $after ) {
 			$new     = wp_unique_post_slug( sanitize_title( $decoded ), $post->ID, $post->post_status, $post->post_type, $post->post_parent );
 			$items[] = array(
 				'id'    => (int) $post->ID,
-				'title' => get_the_title( $post ),
+				'title' => html_entity_decode( get_the_title( $post ), ENT_QUOTES, 'UTF-8' ),
 				'kind'  => $pto ? $pto->labels->singular_name : $post->post_type,
 				'old'   => $decoded,
 				'new'   => $new,

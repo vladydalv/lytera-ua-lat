@@ -3,9 +3,9 @@ Contributors: wpspacenerd
 Donate link: https://www.spacenerd.space/
 Tags: ukr-to-lat, ukr2lat, ukrainian, transliteration, slugs
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -46,6 +46,10 @@ Word-initial letters use the `uatr_initial_table` filter.
 No. Existing slugs change only when you click Convert all in Tools → Lytera UA LAT. After conversion old URLs redirect to the new ones.
 
 == Changelog ==
+
+= 1.0.1 =
+* Ready for WordPress 7.2.
+* Fixed HTML entities in titles on the Tools page preview.
 
 = 1.0.0 =
 * Initial release.
